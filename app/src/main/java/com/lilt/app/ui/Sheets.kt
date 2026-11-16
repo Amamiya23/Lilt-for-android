@@ -113,7 +113,7 @@ fun SongSheet(song: Song, fromPlayer: Boolean, backdrop: String, liked: Boolean,
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             val likeTint = if (liked) MaterialTheme.lilt.like else colors.content
             listOfNotNull(
-                if (online && !fromPlayer) SheetTile(Glyph.Heart, if (liked) "已喜欢" else "喜欢", onLike, likeTint) else null,
+                if (online && !fromPlayer) SheetTile(if (liked) Glyph.HeartFilled else Glyph.Heart, if (liked) "已喜欢" else "喜欢", onLike, likeTint) else null,
                 SheetTile(Glyph.PlayNext, "下一首播放", onPlayNext),
                 if (online) SheetTile(Glyph.PlaylistAdd, "添加到歌单", onAddToPlaylist) else null,
                 if (online) SheetTile(Glyph.Download, "下载", onDownload) else null,

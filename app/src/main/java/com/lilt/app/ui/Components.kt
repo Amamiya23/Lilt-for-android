@@ -124,7 +124,7 @@ enum class Glyph(@param:DrawableRes val res: Int) {
     Home(R.drawable.ic_home), Search(R.drawable.ic_search), User(R.drawable.ic_user),
     Settings(R.drawable.ic_settings), Back(R.drawable.ic_chevron_left), Right(R.drawable.ic_chevron_right),
     Down(R.drawable.ic_chevron_down), More(R.drawable.ic_dots), MoreVertical(R.drawable.ic_dots_vertical),
-    Heart(R.drawable.ic_heart), Queue(R.drawable.ic_playlist), Lyrics(R.drawable.ic_lyrics), Shuffle(R.drawable.ic_shuffle),
+    Heart(R.drawable.ic_heart), HeartFilled(R.drawable.ic_heart_filled), Queue(R.drawable.ic_playlist), Lyrics(R.drawable.ic_lyrics), Shuffle(R.drawable.ic_shuffle),
     Repeat(R.drawable.ic_repeat), RepeatOne(R.drawable.ic_repeat_once), Radio(R.drawable.ic_radio),
     Microphone(R.drawable.ic_microphone_2), Disc(R.drawable.ic_disc), Download(R.drawable.ic_download),
     Plus(R.drawable.ic_plus), Close(R.drawable.ic_x), Refresh(R.drawable.ic_refresh),

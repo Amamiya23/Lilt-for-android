@@ -301,7 +301,7 @@ private fun TrackHeading(title: String, subtitle: String, liked: Boolean, likeBu
 @Composable
 private fun LikeMore(liked: Boolean, likeBusy: Boolean, onLike: () -> Unit, onMore: () -> Unit) {
     Row(Modifier.sharedPanelBounds("likeMore"), horizontalArrangement = Arrangement.spacedBy(0.dp)) {
-        CircleAction(Glyph.Heart, if (liked) "取消喜欢" else "喜欢", Disc, Modifier.size(44.dp), 32.dp, 18.dp,
+        CircleAction(if (liked) Glyph.HeartFilled else Glyph.Heart, if (liked) "取消喜欢" else "喜欢", Disc, Modifier.size(44.dp), 32.dp, 18.dp,
             if (liked) Radix.Like else Color.White, enabled = !likeBusy, onClick = onLike)
         CircleAction(Glyph.More, "更多歌曲操作", Disc, Modifier.size(44.dp), 32.dp, 18.dp, Color.White, onClick = onMore)
     }

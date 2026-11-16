@@ -167,7 +167,7 @@ private fun SongShelfSection(shelf: SongShelf, state: AppState, vm: LiltViewMode
                             val liked = song.mid in state.liked
                             SongRow(song, { vm.play(shelf.songs, shelf.songs.indexOf(song), source = shelf.title) }, {},
                                 active = playing == song.mid, cover = 52.dp, coverRadius = 10.dp) {
-                                IconAction(Glyph.Heart, if (liked) "取消喜欢${song.title}" else "喜欢${song.title}",
+                                IconAction(if (liked) Glyph.HeartFilled else Glyph.Heart, if (liked) "取消喜欢${song.title}" else "喜欢${song.title}",
                                     tint = if (liked) MaterialTheme.lilt.like else MaterialTheme.lilt.textTertiary, iconSize = 20.dp,
                                     onClick = { vm.toggleLike(song) })
                             }
